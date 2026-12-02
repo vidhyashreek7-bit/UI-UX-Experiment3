@@ -1,4 +1,4 @@
-# UI-UX-Experiment2
+# UI-UX-Experiment
 ## NAME: VIDHYA SHREE K
 ## REG.NO: 212225230296
 ## DATE: 20.11.2026
